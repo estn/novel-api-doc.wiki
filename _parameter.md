@@ -67,7 +67,6 @@ KEY亦可作为AES对称加密算法的秘钥，在某些场合需要使用到�
 	nickname、gender、email、birthday、token、appid、stamp、sign
 
 
-
 # 4. Authorization说明
 
 Authorization为Y表示该接口需要在登录的情况下才能调用。在调用此类接口时需要在请求参数中增加token参数。该token参数值为登录接口返回的值	

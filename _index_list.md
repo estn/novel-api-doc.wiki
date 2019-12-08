@@ -5,7 +5,7 @@
 
 * **URL：** https://IP:PORT/novel-app-api/v1/novel/index
 
-* **Authorization：** Y 
+* **Authorization：** N 
 
 * **请求方式：** GET  /  `HTTPS`
 

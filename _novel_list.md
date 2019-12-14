@@ -52,20 +52,5 @@
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
     | data   |[Pager](_vo_pager)|   | 分页数据 |
-
-
-    |   名称       |值类型 | 是否为空 | 描述 |
-    | ------    |------| ---       |------       |
-    | name   |String|   | 名称 |
-    | author   |String|   | 作者 |
-    | intro   |String|   | 简介 |
-    | postDate   |Date|   | 发布日期 |
-    | cover   |URL|   | 封面 |
-    | categoryName   |String|   | 分类 |
-    | isOver   |Integer|   | 是否结束 |
-    | lastUpdate   |Date|   | 最后更新时间 |
-    | lastChapterId   |Long|   | 最后章节的ID |
-    | lastChapterName   |String|   | 最后章节标题 |
-    | novelId   |Long|   | 小说ID |
-
-
+    | data.records   |List<[SearchInfo](_vo_info)>|   | 小说详情列表 |
+    

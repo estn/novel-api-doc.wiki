@@ -19,43 +19,8 @@
         "data":[
             {
                 "name":"综合类型",
+                "count":0,
                 "categoryId":14
-            },
-            {
-                "name":"女生专区",
-                "categoryId":13
-            },
-            {
-                "name":"恐怖悬疑",
-                "categoryId":11
-            },
-            {
-                "name":"游戏竞技",
-                "categoryId":8
-            },
-            {
-                "name":"军事科幻",
-                "categoryId":7
-            },
-            {
-                "name":"历史穿越",
-                "categoryId":6
-            },
-            {
-                "name":"都市言情",
-                "categoryId":5
-            },
-            {
-                "name":"武侠修真",
-                "categoryId":4
-            },
-            {
-                "name":"玄幻魔法",
-                "categoryId":2
-            },
-            {
-                "name":"奇幻频道",
-                "categoryId":1
             }
         ]
     }
@@ -67,3 +32,4 @@
     | ------    |------| ---       |------       |
     | name   |String|   | 分类名称 |
     | categoryId   |Long|   | 分类ID |
+    | count   |Integer|   | 小说数量 |

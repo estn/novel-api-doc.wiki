@@ -19,7 +19,7 @@
         "data":[
             {
                 "name":"综合类型",
-                "count":0,
+                "count":10,
                 "categoryId":14
             }
         ]

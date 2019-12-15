@@ -5,10 +5,12 @@
 * [更新日志](_release_log)
 --- 
 * [1.1 分类列表](_category_list)
-* [1.2 搜索小说](_novel_list)
-* [1.3 章节列表](_index_list)
-* [1.4 章节详情](_chapter_detail)
-* [1.5 推荐列表](_recommend_list)
+* [1.2 搜索小说](_novel_search)
+* [1.3 小说列表](_novel_list)
+* [1.4 章节列表](_index_list)
+* [1.5 章节详情](_chapter_detail)
+* [1.6 推荐列表](_recommend_list)
+* [1.7 排行榜](_rank_list)
 
 
 

@@ -1,7 +1,7 @@
-## :tiger: 搜索小说
+## :tiger: 小说列表
 
 * **功能说明**     
-    - 搜索小说  
+    - 返回指定分类下的小说列表 
 
 * **URL：** https://IP:PORT/novel-app-api/v1/novel/list
 
@@ -14,7 +14,7 @@
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
     | keyword     |String|  | 搜索关键字|
-    | categoryId     |Long|  | 小说分类ID|
+    | tagType     |String|  | <ul><li>HOT 热门</li><li>NEW 新书</li><li>END 完结</li></ul>|
     | current     |Integer| Y | 分页参数|
     | size     |Integer| Y | 每页大小|
 
@@ -26,23 +26,23 @@
         "data":{
             "records":[
                 {
-                    "name":"不灭武尊",
-                    "author":"梁家三少",
-                    "intro":"一门被视为垃圾的功法，一个被同门视作废人的修炼狂人，在得到一枚阴阳玉佩之后，一切将彻底改变。十倍修炼度，令古飞一再突破武道极限，千百年来已被人认定的铁律，被古飞一一打破！奇迹……古飞不相信奇迹，他相信的只有血和汗，在这个武道已经没落，真正的武道奥义已经失传的腾龙大6修炼界，且看古飞如何以武逆天，脚踏道术神通，拳打妖魔鬼怪，怀抱红颜绝色，成就不灭武尊！梁三的书群：群一：73546759(已满）；请加新群：11269273！76376881！梁三完本作品：《都市之古武风流》！！",
-                    "postDate":"2019-11-26 20:19:57",
-                    "cover":"http://muxue.org/public/cover/7a/9f/1f/7a9f1f41202f54ce188ed006fee9dee7.jpg",
-                    "categoryName":"奇幻频道",
+                    "name":"电子竞技一胜者为王",
+                    "author":"观众老爷",
+                    "intro":"电子竞技，菜是原罪。败者为寇，胜者为王。“请问，在当时那种濒临绝境的情况下，你和队里的其他选手是怎么想的呢？”“永不言弃。”",
+                    "postDate":"2019-11-29 17:20:26",
+                    "cover":"http://muxue.org/public/cover/eb/dc/3a/ebdc3a3399e81199c4f3b5337955a46d.jpg",
+                    "categoryName":"军事科幻",
                     "isOver":0,
-                    "lastUpdate":"2019-11-27 11:28:58",
-                    "lastChapterId":5027,
-                    "lastChapterName":"第五千一百七十章 不自量力就是找死",
-                    "novelId":2923
+                    "lastUpdate":"2019-11-29 17:20:26",
+                    "lastChapterId":0,
+                    "lastChapterName":"",
+                    "novelId":3855
                 }
             ],
-            "total":1,
-            "size":10,
+            "total":166,
+            "size":1,
             "current":1,
-            "pages":1
+            "pages":166
         }
     }
     ```
@@ -51,6 +51,5 @@
 
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
-    | data   |[Pager](_vo_pager)|   | 分页数据 |
-    | data.records   |List<[SearchInfo](_vo_info)>|   | 小说详情列表 |
+    | records   |List<[SearchInfo](_vo_info)>|   | 小说详情列表 |
     

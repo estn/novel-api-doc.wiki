@@ -3,7 +3,7 @@
 * **功能说明**     
     - 推荐小说  
 
-* **URL：** https://IP:PORT/novel-app-api/v1/recommend/list
+* **URL：** https://IP:PORT/novel-user-api/v1/recommend/list
 
 * **Authorization：** N 
 

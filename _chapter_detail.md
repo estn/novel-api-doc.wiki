@@ -3,7 +3,7 @@
 * **功能说明**     
     - 章节内容  
 
-* **URL：** https://IP:PORT/novel-app-api/v1/novel/chapter
+* **URL：** https://IP:PORT/novel-user-api/v1/novel/chapter
 
 * **Authorization：** N 
 

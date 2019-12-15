@@ -3,7 +3,7 @@
 * **功能说明**     
     - 搜索小说  
 
-* **URL：** https://IP:PORT/novel-app-api/v1/novel/search
+* **URL：** https://IP:PORT/novel-user-api/v1/novel/search
 
 * **Authorization：** N 
 

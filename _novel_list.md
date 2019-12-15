@@ -3,7 +3,7 @@
 * **功能说明**     
     - 返回指定分类下的小说列表 
 
-* **URL：** https://IP:PORT/novel-app-api/v1/novel/list
+* **URL：** https://IP:PORT/novel-user-api/v1/novel/list
 
 * **Authorization：** N 
 

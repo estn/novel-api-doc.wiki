@@ -3,7 +3,7 @@
 * **功能说明**     
     - 小说分类列表  
 
-* **URL：** https://IP:PORT/novel-app-api/v1/category/list
+* **URL：** https://IP:PORT/novel-user-api/v1/category/list
 
 * **Authorization：** N 
 

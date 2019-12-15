@@ -4,7 +4,7 @@
     - 章节列表  
     - 获取全部的章节信息
 
-* **URL：** https://IP:PORT/novel-app-api/v1/novel/index
+* **URL：** https://IP:PORT/novel-user-api/v1/novel/index
 
 * **Authorization：** N 
 

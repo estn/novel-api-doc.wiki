@@ -13,7 +13,7 @@
 
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
-    | keyword     |String|  | 搜索关键字|
+    | categoryId     |Long|  | 分类ID|
     | tagType     |String|  | <ul><li>HOT 热门</li><li>NEW 新书</li><li>END 完结</li></ul>|
     | current     |Integer| Y | 分页参数|
     | size     |Integer| Y | 每页大小|

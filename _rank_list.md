@@ -3,7 +3,7 @@
 * **功能说明**     
     - 小说排行榜  
 
-* **URL：** https://IP:PORT/novel-user-api/v1/recommend/rank
+* **URL：** https://IP:PORT/novel-user-api/v1/rank/list
 
 * **Authorization：** N 
 

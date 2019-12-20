@@ -24,23 +24,25 @@
         "data":{
             "records":[
                 {
-                    "siteId":63,
-                    "name":"龙王归来",
-                    "author":"凉皮不加糖",
-                    "intro":"我叫王浪，成王败寇的王，浪子回头的浪！！！",
-                    "postDate":"2019-11-24 16:59:22",
-                    "cover":"http://muxue.org/public/cover/6c/69/20/6c6920e32d9466197c26035e83e22309.jpg",
+                    "siteId":71,
+                    "name":"不灭武尊",
+                    "author":"梁家三少",
+                    "intro":"一门被视为垃圾的功法，一个被同门视作废人的修炼狂人，在得到一枚阴阳玉佩之后，一切将彻底改变。十倍修炼度，令古飞一再突破武道极限，千百年来已被人认定的铁律",
+                    "postDate":1575212565000,
+                    "cover":"http://muxue.org/public/cover/7a/9f/1f/7a9f1f41202f54ce188ed006fee9dee7.jpg",
+                    "categoryId":1,
+                    "categoryName":"奇幻频道",
                     "isOver":0,
-                    "lastUpdate":"2019-11-28 10:17:20",
-                    "lastChapterId":1775,
-                    "lastChapterName":"第1789章 不能死",
-                    "novelId":4
+                    "lastUpdate":1576087585000,
+                    "lastChapterId":5110,
+                    "lastChapterName":"第五千二百零九章 拔不出的战矛",
+                    "novelId":1
                 }
             ],
-            "total":3872,
+            "total":5681,
             "size":1,
             "current":1,
-            "pages":3872
+            "pages":5681
         }
     }
     ```

@@ -5,17 +5,19 @@
 
     ```json
     {
-        "siteId":2,
-        "name":"我有十个装备栏",
-        "author":"只会敲键盘",
-        "intro":"孟浪重生了，来到了一个妖邪黑祸横行的世界。索性自己带了十个装备栏。你杀了一个妖邪精魄+1你装备了铁剑:力量+1你装备了辟邪符:辟邪能力+1你消耗10精魄强化了辟邪符。辟邪能力+5你将铁剑与辟邪符融合生成新装备辟邪剑消耗100精魄。力量+10辟邪能力+10孟浪:说起来你可能不信，我不仅不怕妖邪，我还特别喜欢妖邪！",
-        "postDate":"2019-11-24 16:59:12",
-        "cover":"http://muxue.org/public/cover/5c/3b/51/5c3b51aa59e42b217b9e291c7540cc65.jpg",
+        "siteId":71,
+        "name":"龙王归来（王浪林雅琪）",
+        "author":"凉皮不加糖",
+        "intro":"我叫王浪，成王败寇的王，浪子回头的浪！！！",
+        "postDate":1575596789000,
+        "cover":"http://muxue.org/public/cover/6c/69/20/6c6920e32d9466197c26035e83e22309.jpg",
+        "categoryId":4,
+        "categoryName":"武侠修真",
         "isOver":0,
-        "lastUpdate":"2019-11-24 16:59:13",
-        "lastChapterId":22,
-        "lastChapterName":"第二十二章：第一次装备融合",
-        "novelId":2
+        "lastUpdate":1575697960000,
+        "lastChapterId":1784,
+        "lastChapterName":"第1798章 臊子面（大结局）",
+        "novelId":4327
     }
     ```
 
@@ -28,6 +30,7 @@
     | intro   |String|   | 简介 |
     | postDate   |Date|   | 发布日期 |
     | cover   |URL|   | 封面 |
+    | categoryId   |Long|   | 分类ID |
     | categoryName   |String|   | 分类 |
     | isOver   |Integer|   | 是否结束 |
     | lastUpdate   |Date|   | 最后更新时间 |

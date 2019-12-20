@@ -22,28 +22,23 @@
     ```json
     {
         "code":"ACK.0001",
-        "data":{
-            "records":[
-                {
-                    "siteId":63,
-                    "name":"不灭武尊",
-                    "author":"梁家三少",
-                    "intro":"一门被视为垃圾的功法，一个被同门视作废人的修炼狂人，在得到一枚阴阳玉佩之后，一切将彻底改变。十倍修炼度，令古飞一再突破武道极限，千百年来已被人认定的铁律，被古飞一一打破！奇迹……古飞不相信奇迹，他相信的只有血和汗，在这个武道已经没落，真正的武道奥义已经失传的腾龙大6修炼界，且看古飞如何以武逆天，脚踏道术神通，拳打妖魔鬼怪，怀抱红颜绝色，成就不灭武尊！梁三的书群：群一：73546759(已满）；请加新群：11269273！76376881！梁三完本作品：《都市之古武风流》！！",
-                    "postDate":"2019-11-26 20:19:57",
-                    "cover":"http://muxue.org/public/cover/7a/9f/1f/7a9f1f41202f54ce188ed006fee9dee7.jpg",
-                    "categoryName":"奇幻频道",
-                    "isOver":0,
-                    "lastUpdate":"2019-11-27 11:28:58",
-                    "lastChapterId":5027,
-                    "lastChapterName":"第五千一百七十章 不自量力就是找死",
-                    "novelId":2923
-                }
-            ],
-            "total":1,
-            "size":10,
-            "current":1,
-            "pages":1
-        }
+        "data":[
+            {
+                "siteId":71,
+                "name":"龙王归来（王浪林雅琪）",
+                "author":"凉皮不加糖",
+                "intro":"我叫王浪，成王败寇的王，浪子回头的浪！！！",
+                "postDate":1575596789000,
+                "cover":"http://muxue.org/public/cover/6c/69/20/6c6920e32d9466197c26035e83e22309.jpg",
+                "categoryId":4,
+                "categoryName":"武侠修真",
+                "isOver":0,
+                "lastUpdate":1575697960000,
+                "lastChapterId":1784,
+                "lastChapterName":"第1798章 臊子面（大结局）",
+                "novelId":4327
+            }
+        ]
     }
     ```
 
@@ -51,5 +46,5 @@
 
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
-    | records   |List<[SearchInfo](_vo_info)>|   | 小说详情列表 |
+    | data   |List<[SearchInfo](_vo_info)>|   | 小说详情列表 |
     

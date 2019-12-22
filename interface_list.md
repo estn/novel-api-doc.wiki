@@ -12,6 +12,7 @@
 * [1.6 推荐列表](_recommend_list)
 * [1.7 排行榜](_rank_list)
 * [1.8 搜索关键字列表](_novel_search_keyword)
+* [1.9 版本检查](_version_upgrade)
 
 
 

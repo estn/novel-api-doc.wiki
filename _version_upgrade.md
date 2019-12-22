@@ -3,7 +3,7 @@
 * **功能说明**     
     - 版本升级检查  
 
-* **URL：** https://IP:PORT/novel-user-api/v1/version/upgrage
+* **URL：** https://IP:PORT/novel-user-api/v1/version/upgrade
 
 * **Authorization：** N 
 

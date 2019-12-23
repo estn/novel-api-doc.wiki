@@ -3,7 +3,7 @@
 * **功能说明**     
     - 小说详情 
 
-* **URL：** https://IP:PORT/novel-user-api/v1/novel/detail
+* **URL：** https://IP:PORT/novel-user-api/v1/novel/details
 
 * **Authorization：** N 
 

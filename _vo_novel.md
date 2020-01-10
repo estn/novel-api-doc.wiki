@@ -6,7 +6,6 @@
     ```json
     {
         "name":"网游之剧毒",
-        "siteId":1,
         "categoryId":5,
         "categoryName":"网游小说",
         "author":"黑乎乎的老妖",
@@ -26,7 +25,6 @@
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
     | name   |String|   | 名称 |
-    | siteId   |Long|   | 站点ID |
     | categoryId   |Long|   | 分类ID |
     | categoryName   |String|   | 分类 |
     | author   |String|   | 作者 |

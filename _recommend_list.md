@@ -24,25 +24,25 @@
         "data":{
             "records":[
                 {
-                    "siteId":71,
-                    "name":"不灭武尊",
-                    "author":"梁家三少",
-                    "intro":"一门被视为垃圾的功法，一个被同门视作废人的修炼狂人，在得到一枚阴阳玉佩之后，一切将彻底改变。十倍修炼度，令古飞一再突破武道极限，千百年来已被人认定的铁律",
-                    "postDate":1575212565000,
-                    "cover":"http://muxue.org/public/cover/7a/9f/1f/7a9f1f41202f54ce188ed006fee9dee7.jpg",
-                    "categoryId":1,
-                    "categoryName":"奇幻频道",
-                    "isOver":0,
-                    "lastUpdate":1576087585000,
-                    "lastChapterId":5110,
-                    "lastChapterName":"第五千二百零九章 拔不出的战矛",
-                    "novelId":1
+                    "name":"极品太子爷",
+                    "siteId":1,
+                    "categoryId":3,
+                    "categoryName":"都市小说",
+                    "author":"浮沉",
+                    "description":"唐生，官宦子弟，重生回到17岁那年拾缺补憾，重塑家族辉煌！如何当一个低调的官二代？最重要的是让父亲这个官一代仕途稳健，青云直上。那一世因缘际会所错过的少女，这一世要呵护她一生；那一世嫌弃自己没前途和钱途的女人，这一世要让她悔恨交集！“儿子，你爸是书记，你要低调啊！”“老妈，我已经很低调了。”“砸了人家的大奔，这是低调？”“这个……是失手了！”【级5oo大群：1o74487o3（本群是VIp书友群，谢绝非订阅书友）】",
+                    "cover":"https://www.zwdu.com/files/article/image/7/7601/7601s.jpg",
+                    "ending":true,
+                    "lastUpdateTime":1423771467000,
+                    "lastChapterIndex":1574,
+                    "lastChapterName":"第一章 惊悚",
+                    "status":"ONLINE",
+                    "novelId":45
                 }
             ],
-            "total":5681,
+            "total":2,
             "size":1,
             "current":1,
-            "pages":5681
+            "pages":2
         }
     }
     ```
@@ -51,6 +51,6 @@
 
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
-    | records   |List<[SearchInfo](_vo_info)>|   | 小说详情列表 |
+    | records   |List<[Novel](_vo_novel)>|   | 小说详情列表 |
 
 

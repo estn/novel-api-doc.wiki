@@ -23,11 +23,9 @@
         "code":"ACK.0001",
         "data":[
             {
-                "siteId":77,
-                "novelId":41,
-                "name":"第1章 重头再来",
-                "time":1575596789000,
-                "chapterNo":1
+                "novelId":44,
+                "index":1,
+                "title":"第一章 悲情农场王子"
             }
         ]
     }
@@ -38,9 +36,5 @@
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
     | novelId   |Long|   | 小说ID |
-    | name   |String|   | 名称 |
-    | time   |Date|   | 最后更新时间 |
-    | chapterNo   |Long|   | 章节编号 |
-    | siteId   |Long|   | 站点ID |
-
-
+    | index   |Long|   | 章节编号 |
+    | title   |String|   | 名称 |

@@ -25,25 +25,25 @@
         "data":{
             "records":[
                 {
-                    "siteId":75,
-                    "name":"最后一个摸金校尉",
-                    "author":"刘十八",
-                    "intro":"男人的烦恼是陪女人逛街；女人的快乐是让男人洗碗。有格调的男人还有第三个选择，可以拉着女人来看这本书，你们将食不知味，夜不能寐，至少可以忘记洗碗————一个盗墓人推动了这个世界崛起，铸就时代传奇；而这个时代的人，亲眼见证了这个奇迹……故事，要从千年古村刘家屯开始说起，那一天惊雷四起、天生异象，活人倒地、死人翻身——2018年度的盗墓挖宝类独门妖书——舍我其谁、非它莫属！",
-                    "postDate":1575760504000,
-                    "cover":"http://muxue.org/public/cover/19/80/f2/1980f204b46bb690c0c6edab5e10a161.jpg",
-                    "categoryId":6,
-                    "categoryName":"奇幻频道",
-                    "isOver":0,
-                    "lastUpdate":1575760506000,
-                    "lastChapterId":1630,
-                    "lastChapterName":"第1618章 打败我 你就能说服我",
-                    "novelId":4814
+                    "name":"网游之剧毒",
+                    "siteId":1,
+                    "categoryId":5,
+                    "categoryName":"网游小说",
+                    "author":"黑乎乎的老妖",
+                    "description":"这是一个意外地被捧为高手的胖子，为了保持所谓的高手形象，不得不开始装逼的故事…………………………继《网游之最强房东》后，本人的第二本书，欢迎收藏养肥。另：对本书主角不喜，请勿入，谢谢",
+                    "cover":"https://www.zwdu.com/files/article/image/7/7600/7600s.jpg",
+                    "ending":true,
+                    "lastUpdateTime":1346428517000,
+                    "lastChapterIndex":686,
+                    "lastChapterName":"完本感言（请看看）",
+                    "status":"ONLINE",
+                    "novelId":44
                 }
             ],
-            "total":5681,
+            "total":10,
             "size":1,
             "current":1,
-            "pages":5681
+            "pages":10
         }
     }
     ```
@@ -52,6 +52,6 @@
 
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
-    | records   |List<[SearchInfo](_vo_info)>|   | 小说详情列表 |
+    | records   |List<[Novel](_vo_novel)>|   | 小说详情列表 |
 
 

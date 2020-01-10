@@ -22,43 +22,27 @@
         "code":"ACK.0001",
         "data":[
             {
-                "siteId":71,
-                "name":"花豹突击队",
-                "author":"竹香书屋",
-                "intro":"世代隐居山林的武术世家子弟万林携带"兽王"小花豹机缘巧合地参加了军队特战部队，并以他们为核心组建了花豹突击队。主人公一人一兽绝世的武功和奇异的兽能，统领山间猛兽解救战友于危难，与一切邪恶势力展开了一系列殊死搏斗。作品以细腻的描写手法彰显了以万林为代表的一批现代中国军人的风采，以拟人的手法描述了兽王小花豹统领狮狼虎豹奋勇杀敌的感人故事。书友群号：336093992",
-                "postDate":1575212587000,
-                "cover":"http://muxue.org/public/cover/23/21/71/2321719adba4f5a23f255fdd1ff24241.jpg",
+                "name":"网游之剧毒",
+                "siteId":1,
                 "categoryId":5,
-                "categoryName":"都市言情",
-                "isOver":0,
-                "lastUpdate":1576444999000,
-                "lastChapterId":4899,
-                "lastChapterName":"第四千九百一十五章 告别天坑",
-                "novelId":6
-            },
-            {
-                "siteId":71,
-                "name":"我是幕后大佬",
-                "author":"一刀斩斩斩",
-                "intro":"继承了阴间老祖遗产的陆无最近很愁。因为除了府君这个虚名，老祖不但什么都没有留下，甚至原本的下属也全部背叛，瓜分了本属于他的领地。在这种情况下，陆无依靠老祖研发的神器开始打造游戏服务器，引渡阳间玩家，制作主线任务、副本、剧情、npc等，依靠玩家的力量，开始了自己的征伐之路。",
-                "postDate":1575212886000,
-                "cover":"http://muxue.org/public/cover/a7/74/7a/a7747a3aa3c66dbebdee754770bba62d.jpg",
-                "categoryId":7,
-                "categoryName":"军事科幻",
-                "isOver":0,
-                "lastUpdate":1576593419000,
-                "lastChapterId":317,
-                "lastChapterName":"第758章 新的征战",
-                "novelId":38
+                "categoryName":"网游小说",
+                "author":"黑乎乎的老妖",
+                "description":"这是一个意外地被捧为高手的胖子，为了保持所谓的高手形象，不得不开始装逼的故事…………………………继《网游之最强房东》后，本人的第二本书，欢迎收藏养肥。另：对本书主角不喜，请勿入，谢谢",
+                "cover":"https://www.zwdu.com/files/article/image/7/7600/7600s.jpg",
+                "ending":true,
+                "lastUpdateTime":1346428517000,
+                "lastChapterIndex":686,
+                "lastChapterName":"完本感言（请看看）",
+                "status":"ONLINE",
+                "novelId":44
             }
         ]
     }
-
     ```
 
 * **响应参数**     
 
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
-    | data   |List<[SearchInfo](_vo_info)>|   | 小说详情列表 |
+    | data   |List<[Novel](_vo_novel)>|   | 小说详情列表 |
     

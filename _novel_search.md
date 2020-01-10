@@ -24,19 +24,19 @@
         "code":"ACK.0001",
         "data":[
             {
-                "siteId":71,
-                "name":"龙王归来（王浪林雅琪）",
-                "author":"凉皮不加糖",
-                "intro":"我叫王浪，成王败寇的王，浪子回头的浪！！！",
-                "postDate":1575596789000,
-                "cover":"http://muxue.org/public/cover/6c/69/20/6c6920e32d9466197c26035e83e22309.jpg",
-                "categoryId":4,
-                "categoryName":"武侠修真",
-                "isOver":0,
-                "lastUpdate":1575697960000,
-                "lastChapterId":1784,
-                "lastChapterName":"第1798章 臊子面（大结局）",
-                "novelId":4327
+                "name":"网游之剧毒",
+                "siteId":1,
+                "categoryId":5,
+                "categoryName":"网游小说",
+                "author":"黑乎乎的老妖",
+                "description":"这是一个意外地被捧为高手的胖子，为了保持所谓的高手形象，不得不开始装逼的故事…………………………继《网游之最强房东》后，本人的第二本书，欢迎收藏养肥。另：对本书主角不喜，请勿入，谢谢",
+                "cover":"https://www.zwdu.com/files/article/image/7/7600/7600s.jpg",
+                "ending":true,
+                "lastUpdateTime":1346428517000,
+                "lastChapterIndex":686,
+                "lastChapterName":"完本感言（请看看）",
+                "status":"PENDING",
+                "novelId":44
             }
         ]
     }
@@ -46,5 +46,5 @@
 
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
-    | data   |List<[SearchInfo](_vo_info)>|   | 小说详情列表 |
+    | data   |List<[Novel](_vo_novel)>|   | 小说详情列表 |
     

@@ -13,9 +13,8 @@
 
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
-    | siteId     |Long|  | 站点ID |
     | novelId     |Long|  | 小说ID|
-    | chapterNo     |Long|  | 章节ID|
+    | index     |Long|  | 章节ID|
 
 * **响应示例**
 

@@ -18,9 +18,9 @@
         "code":"ACK.0001",
         "data":[
             {
-                "name":"综合类型",
-                "count":10,
-                "categoryId":14
+                "name":"玄幻小说",
+                "count":0,
+                "categoryId":1
             }
         ]
     }
@@ -31,5 +31,5 @@
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
     | name   |String|   | 分类名称 |
-    | categoryId   |Long|   | 分类ID |
     | count   |Integer|   | 小说数量 |
+    | categoryId   |Long|   | 分类ID |

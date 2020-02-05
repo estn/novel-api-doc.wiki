@@ -16,6 +16,7 @@ KEY亦可作为AES对称加密算法的秘钥，在某些场合需要使用到�
 | platform | String(10) | Y | 平台. ANDROID / IOS |
 | ua | String(20) | Y | User-Agent. 用户的手机信息. 格式:ANDROID-huawei-i9-5.4 |
 | version | String(10) | Y | 客户端版本号.  格式: x.y.z |
+| deviceId | String(50) | Y | 设备ID. 用于唯一标识一个终端设备 |
 | nonce |String(50) | Y | 随机字符串|
 | timestamp | long | Y | 时间戳. 单位:毫秒 |
 | sign | String(32) | Y | MD5签名参数：签名请求参数，防止数据在传输过程中被窜改 |

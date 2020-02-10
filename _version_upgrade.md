@@ -17,8 +17,10 @@
     {
         "code":"ACK.0001",
         "data":{
-            "upgrade":"NONE",
-            "url":"http://muxue.org/1.apk"
+            "upgrade":"FORCE",
+            "version":"1.1.1",
+            "log":"1",
+            "url":"https://muxue.org/1234.apk"
         }
     }
     ```
@@ -29,5 +31,6 @@
     | ------    |------| ---       |------       |
     | upgrade   |String|   | <ul><li>NONE 无需更新</li><li>OPTIONAL 可选更新</li><li>FORCEFORCE 强制更新</li></ul> |
     | url   |String|   | 最新版本地址 |
-
+    | version   |String|   | 版本号 |
+    | log   |String|   | 更新日志 |
 

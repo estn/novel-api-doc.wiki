@@ -13,8 +13,8 @@
 
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
-    | categoryId     |Long|  | 分类ID|
-    | tagType     |String|  | <ul><li>HOT 热门</li><li>NEW 新书</li><li>END 完结</li></ul>|
+    | categoryId     |Long|  | 分类ID(不传表示获取全部分类)|
+    | tagType     |String|  | <ul><li>HOT 热门</li><li>NEW 新书</li><li>SERIAL 连载</li><li>END 完结</li></ul>|
     | current     |Integer| Y | 分页参数|
     | size     |Integer| Y | 每页大小|
 

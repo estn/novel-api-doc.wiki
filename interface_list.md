@@ -15,5 +15,6 @@
 * [1.9 版本检查](_version_upgrade)
 * [1.10 小说详情](_novel_detail)
 * [1.11 上报章节失败](_chapter_report)
+* [1.12 检查APP状态](_profile_status)
 
 

@@ -16,5 +16,6 @@
 * [1.10 小说详情](_novel_detail)
 * [1.11 上报章节失败](_chapter_report)
 * [1.12 检查APP状态](_profile_status)
+* [1.13 APP配置](_profile_config)
 
 

@@ -68,8 +68,8 @@
     | description   |String|   | 描述 |
     | thumbnails   |List\<Thumbnail\>|   | 封面图集 |
     |  **视频返回**  ||   |  |
-    | duration   |Long| Y  | 最后章节的ID |
-    | publishedAt   |Long| Y  | 最后章节标题 |
+    | duration   |Long| Y  | 时长 |
+    | publishedAt   |Long| Y  | 视频发布时间 |
     | viewCount   |Long|  Y |观看数  |
     | likeCount   |Long|  Y | 点赞数 |
     | favoriteCount   |Long|Y   | 收藏数 |
@@ -77,7 +77,7 @@
     |   **播放列表返回** ||   |  |
     | videoCount   |Long|   Y| 视频数|
 
-* **响应参数-Thumbnail**
+* **Thumbnail**
   
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |

@@ -1,5 +1,5 @@
 
-## Novel数据结构
+## Media数据结构
 
 * **响应示例**
 
@@ -67,12 +67,14 @@
     | title   |String|   | 标题 |
     | description   |String|   | 描述 |
     | thumbnails   |Long|   | 封面图集 |
+    |    ||   |  |
     | duration   |Long| Y  | 最后章节的ID(**视频**) |
     | publishedAt   |Long| Y  | 最后章节标题(**视频**) |
     | viewCount   |Long|  Y |观看数(**视频**)  |
     | likeCount   |Long|  Y | 点赞数(**视频**) |
     | favoriteCount   |Long|Y   | 收藏数(**视频**) |
     | commentCount   |Long| Y  |  评论数(**视频**)|
+    |    ||   |  |
     | videoCount   |Long|   Y| 视频数(**播放列表**) |
 
 

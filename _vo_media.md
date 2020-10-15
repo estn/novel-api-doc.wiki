@@ -66,7 +66,7 @@
     | targetType   |String|   | 目标类型<ul><li>VIDEO 视频</li><li>PLAYLIST 播放列表</li></ul> |
     | title   |String|   | 标题 |
     | description   |String|   | 描述 |
-    | thumbnails   |Long|   | 封面图集 |
+    | thumbnails   |List\<Thumbnail\>|   | 封面图集 |
     |  **视频返回**  ||   |  |
     | duration   |Long| Y  | 最后章节的ID |
     | publishedAt   |Long| Y  | 最后章节标题 |
@@ -77,8 +77,14 @@
     |   **播放列表返回** ||   |  |
     | videoCount   |Long|   Y| 视频数|
 
+### Thumbnail
 
-
+    |   名称       |值类型 | 是否为空 | 描述 |
+    | ------    |------| ---       |------       |
+    | type   |String|   | 缩略图类型 |
+    | url   |URL|   | 资源地址 |
+    | width   |Integer|   | 宽度 |
+    | height   |Integer|   | 高度 |
 
 
 

@@ -67,15 +67,15 @@
     | title   |String|   | 标题 |
     | description   |String|   | 描述 |
     | thumbnails   |Long|   | 封面图集 |
-    |  视频专有  ||   |  |
-    | duration   |Long| Y  | 最后章节的ID(**视频**) |
-    | publishedAt   |Long| Y  | 最后章节标题(**视频**) |
-    | viewCount   |Long|  Y |观看数(**视频**)  |
-    | likeCount   |Long|  Y | 点赞数(**视频**) |
-    | favoriteCount   |Long|Y   | 收藏数(**视频**) |
-    | commentCount   |Long| Y  |  评论数(**视频**)|
-    |   播放列表专有 ||   |  |
-    | videoCount   |Long|   Y| 视频数(**播放列表**) |
+    |  **视频返回**  ||   |  |
+    | duration   |Long| Y  | 最后章节的ID |
+    | publishedAt   |Long| Y  | 最后章节标题 |
+    | viewCount   |Long|  Y |观看数  |
+    | likeCount   |Long|  Y | 点赞数 |
+    | favoriteCount   |Long|Y   | 收藏数 |
+    | commentCount   |Long| Y  |  评论数|
+    |   **播放列表返回** ||   |  |
+    | videoCount   |Long|   Y| 视频数|
 
 
 

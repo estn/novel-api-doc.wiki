@@ -5,53 +5,47 @@
 
     ```json
     {
-        "id":129,
-        "channelId":7,
-        "channelName":"媒体库-首页",
-        "targetId":31,
+        "id":37,
+        "createTime":1605596972000,
+        "updateTime":1605596972000,
+        "positionId":4,
+        "targetId":47,
         "targetType":"VIDEO",
         "sequence":0,
-        "title":"Suboi Live on ASIA RISING FOREVER",
-        "description":"Suboi performing",
+        "targetName":"Joji & Jackson Wang - Walking ft. Swae Lee & Major Lazer (Official Video)",
         "thumbnails":[
             {
                 "type":"DEFAULT",
-                "url":"https://i.ytimg.com/vi/A5fxwVGfcoQ/default.jpg",
+                "url":"https://i.ytimg.com/vi/pz1ztvu77FM/default.jpg",
                 "width":120,
                 "height":90
             },
             {
                 "type":"HIGH",
-                "url":"https://i.ytimg.com/vi/A5fxwVGfcoQ/hqdefault.jpg",
+                "url":"https://i.ytimg.com/vi/pz1ztvu77FM/hqdefault.jpg",
                 "width":480,
                 "height":360
             },
             {
                 "type":"MAXRES",
-                "url":"https://i.ytimg.com/vi/A5fxwVGfcoQ/maxresdefault.jpg",
+                "url":"https://i.ytimg.com/vi/pz1ztvu77FM/maxresdefault.jpg",
                 "width":1280,
                 "height":720
             },
             {
                 "type":"MEDIUM",
-                "url":"https://i.ytimg.com/vi/A5fxwVGfcoQ/mqdefault.jpg",
+                "url":"https://i.ytimg.com/vi/pz1ztvu77FM/mqdefault.jpg",
                 "width":320,
                 "height":180
             },
             {
                 "type":"STANDARD",
-                "url":"https://i.ytimg.com/vi/A5fxwVGfcoQ/sddefault.jpg",
+                "url":"https://i.ytimg.com/vi/pz1ztvu77FM/sddefault.jpg",
                 "width":640,
                 "height":480
             }
         ],
-        "duration":370,
-        "publishedAt":1589810404000,
-        "viewCount":27816,
-        "likeCount":1309,
-        "favoriteCount":0,
-        "commentCount":88,
-        "videoCount":0
+        "youtubeVideoId":"pz1ztvu77FM"
     }
     ```
 
@@ -59,32 +53,18 @@
 
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
-    | id   |Long|   | 媒体资源ID |
-    | channelId   |Long|   | 频道ID |
-    | channelName   |String|   | 频道名称 |
-    | targetId   |Long|   | 目标ID(根据targetType来决定是videoId还是playlistId) |
-    | targetType   |String|   | 目标类型<ul><li>VIDEO 视频</li><li>PLAYLIST 播放列表</li></ul> |
-    | title   |String|   | 标题 |
-    | description   |String|   | 描述 |
-    | thumbnails   |List\<Thumbnail\>|   | 封面图集 |
-    |  **视频返回**  ||   |  |
-    | duration   |Long| Y  | 时长 |
-    | publishedAt   |Long| Y  | 视频发布时间 |
-    | viewCount   |Long|  Y |观看数  |
-    | likeCount   |Long|  Y | 点赞数 |
-    | favoriteCount   |Long|Y   | 收藏数 |
-    | commentCount   |Long| Y  |  评论数|
-    |   **播放列表返回** ||   |  |
-    | videoCount   |Long|   Y| 视频数|
+    | id   |Long|   | 关系ID |
+    | positionId   |Long|   | 版位ID(版位列表时返回本字段) |
+    | playlistId   |Long|   | 播放列表ID(播放列表时返回本字段) |
+    | singerId   |Long|   | 歌手ID(歌手列表时返回本字段) |
+    | targetId   |Long|   | 目标ID(可能是歌手ID、播放列表ID、视频ID) |
+    | targetType   |String|   | 版位类型 <ul><li>VIDEO 视频</li><li>PLAYLIST 播放列表</li><li>SINGER 歌手</li></ul> |
+    | targetName   |String|   | 名称标题 |
+    | youtubeVideoId   |String|   | 当targetType=VIDEO时返回YouTube视频侧ID |
+    | thumbnails   |String|   | 封面图集(一般现在DEFAULT展示,其他的类型可能没有)|
+    
 
-* **Thumbnail**
-  
-    |   名称       |值类型 | 是否为空 | 描述 |
-    | ------    |------| ---       |------       |
-    | type   |String|   | 缩略图类型 |
-    | url   |URL|   | 资源地址 |
-    | width   |Integer|   | 宽度 |
-    | height   |Integer|   | 高度 |
+
 
 
 

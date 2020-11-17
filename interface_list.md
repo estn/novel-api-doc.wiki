@@ -22,5 +22,7 @@
 --- 
 ## Media API 
 --- 
-* [1 媒体库列表 ](_media_list)
+* [1 版位列表 ](_position_list)
+* [2 播放列表 ](_playlist_list)
+* [3 歌手列表 ](_singer_list)
 

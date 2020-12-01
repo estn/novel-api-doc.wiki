@@ -13,8 +13,8 @@
 * 
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
-    | keyword     |String|  |搜索关键字|
-    | targetType     |String|  |搜索类型 <ul><li>VIDEO 视频</li><li>SINGER 歌手</li></ul>|
+    | keyword     |String| Y |搜索关键字|
+    | targetType     |String| Y |搜索类型 <ul><li>VIDEO 视频</li><li>SINGER 歌手</li></ul>|
     | current     |Integer| Y | 分页参数|
     | size     |Integer| Y | 每页大小|
 
@@ -54,7 +54,7 @@
     |   名称       |值类型 | 是否为空 | 描述 |
     | ------    |------| ---       |------       |
     | targetId   |Long|   | 目标ID(可能是歌手ID、视频ID) |
-    | targetType   |String|   | 版位类型 <ul><li>VIDEO 视频</li><li>PLAYLIST 播放列表</li><li>SINGER 歌手</li></ul> |
+    | targetType   |String|   | 版位类型 <ul><li>VIDEO 视频</li><li>SINGER 歌手</li></ul> |
     | targetName   |String|   | 名称标题 |
     | youtubeVideoId   |String|   | 当targetType=VIDEO时返回YouTube视频侧ID |
     | thumbnails   |String|   | 封面图集(一般现在DEFAULT展示,其他的类型可能没有)|

@@ -25,4 +25,5 @@
 * [1 版位列表 ](_position_list)
 * [2 播放列表 ](_playlist_list)
 * [3 歌手列表 ](_singer_list)
+* [4 搜索 ](_search_list)
 

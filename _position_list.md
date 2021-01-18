@@ -13,7 +13,8 @@
 * 
     |   名称   |值类型 | 是否必须 | 描述          |
     | ------  | ------ | ------   | ------        |
-    | positionUuid     |String|  |版位UUID|
+    | positionUuid     |String| Y |版位UUID|
+    | orderField     |String|  |排序规则<ul><li>id 主键ID降序</li><li>create_time 创建时间降序</li></ul> |
     | current     |Integer| Y | 分页参数|
     | size     |Integer| Y | 每页大小|
 
